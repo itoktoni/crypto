@@ -1,0 +1,26 @@
+{
+  "resources/auth/css/style.scss": {
+    "file": "assets/style-CWspmG4a.css",
+    "src": "resources/auth/css/style.scss",
+    "isEntry": true
+  },
+  "resources/auth/images/bg-inner.png": {
+    "file": "assets/bg-inner-CLiQPVWY.png",
+    "src": "resources/auth/images/bg-inner.png"
+  },
+  "resources/auth/images/bg-registration-form-9.jpg": {
+    "file": "assets/bg-registration-form-9-Cl5P6dPl.jpg",
+    "src": "resources/auth/images/bg-registration-form-9.jpg"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-D-O1ymL_.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/sass/app.scss": {
+    "file": "assets/app-CkruPh6M.css",
+    "src": "resources/sass/app.scss",
+    "isEntry": true
+  }
+}
